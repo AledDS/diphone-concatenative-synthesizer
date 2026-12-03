@@ -1,0 +1,94 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 2.4778333333333333 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Difono" 
+        xmin = 0 
+        xmax = 2.4778333333333333 
+        intervals: size = 20 
+        intervals [1]:
+            xmin = 0 
+            xmax = 0.35871046838831017 
+            text = "" 
+        intervals [2]:
+            xmin = 0.35871046838831017 
+            xmax = 0.4143756825086805 
+            text = "b_" 
+        intervals [3]:
+            xmin = 0.4143756825086805 
+            xmax = 0.5001928876109182 
+            text = "bl" 
+        intervals [4]:
+            xmin = 0.5001928876109182 
+            xmax = 0.6254396193817515 
+            text = "la" 
+        intervals [5]:
+            xmin = 0.6254396193817515 
+            xmax = 0.7390894315441744 
+            text = "as" 
+        intervals [6]:
+            xmin = 0.7390894315441744 
+            xmax = 0.871294315080054 
+            text = "s" 
+        intervals [7]:
+            xmin = 0.871294315080054 
+            xmax = 0.9246401452787423 
+            text = "f" 
+        intervals [8]:
+            xmin = 0.9246401452787423 
+            xmax = 0.9803053593991126 
+            text = "fl" 
+        intervals [9]:
+            xmin = 0.9803053593991126 
+            xmax = 1.0962745554832176 
+            text = "la" 
+        intervals [10]:
+            xmin = 1.0962745554832176 
+            xmax = 1.202966215880594 
+            text = "as" 
+        intervals [11]:
+            xmin = 1.202966215880594 
+            xmax = 1.34212925118152 
+            text = "s" 
+        intervals [12]:
+            xmin = 1.34212925118152 
+            xmax = 1.4720147507957175 
+            text = "t" 
+        intervals [13]:
+            xmin = 1.4720147507957175 
+            xmax = 1.5485544202112267 
+            text = "tl" 
+        intervals [14]:
+            xmin = 1.5485544202112267 
+            xmax = 1.6598848484519675 
+            text = "la" 
+        intervals [15]:
+            xmin = 1.6598848484519675 
+            xmax = 1.7712152766927083 
+            text = "as" 
+        intervals [16]:
+            xmin = 1.7712152766927083 
+            xmax = 1.9150170798369983 
+            text = "s" 
+        intervals [17]:
+            xmin = 1.9150170798369983 
+            xmax = 2.033305659842785 
+            text = "a" 
+        intervals [18]:
+            xmin = 2.033305659842785 
+            xmax = 2.1376779363184797 
+            text = "ab" 
+        intervals [19]:
+            xmin = 2.1376779363184797 
+            xmax = 2.2675634359326775 
+            text = "_b" 
+        intervals [20]:
+            xmin = 2.2675634359326775 
+            xmax = 2.4778333333333333 
+            text = "" 

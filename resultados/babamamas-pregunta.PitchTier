@@ -1,0 +1,285 @@
+File type = "ooTextFile"
+Object class = "PitchTier"
+
+xmin = 0 
+xmax = 2.47525 
+points: size = 93 
+points [1]:
+    number = 0.13512500000000002
+    value = 19.37327542008563
+points [2]:
+    number = 0.150125
+    value = 21.617291725989272
+points [3]:
+    number = 0.16512500000000002
+    value = 24.27862300040706
+points [4]:
+    number = 0.180125
+    value = 27.559084366065118
+points [5]:
+    number = 0.19512500000000002
+    value = 30.845563480750474
+points [6]:
+    number = 0.210125
+    value = 34.065559776450904
+points [7]:
+    number = 0.22512500000000002
+    value = 37.26165779023493
+points [8]:
+    number = 0.240125
+    value = 40.59675851618159
+points [9]:
+    number = 0.255125
+    value = 44.2585747839249
+points [10]:
+    number = 0.270125
+    value = 48.03582823857247
+points [11]:
+    number = 0.285125
+    value = 51.87496556187466
+points [12]:
+    number = 0.30012500000000003
+    value = 55.672302428923224
+points [13]:
+    number = 0.315125
+    value = 59.46391988213106
+points [14]:
+    number = 0.330125
+    value = 63.05740208386476
+points [15]:
+    number = 0.345125
+    value = 66.13359335720237
+points [16]:
+    number = 0.36012500000000003
+    value = 68.53995001513104
+points [17]:
+    number = 0.375125
+    value = 70.82186705955675
+points [18]:
+    number = 0.390125
+    value = 73.92809380717516
+points [19]:
+    number = 0.405125
+    value = 77.26262544770081
+points [20]:
+    number = 0.420125
+    value = 80.1134019286914
+points [21]:
+    number = 0.435125
+    value = 82.35475991994223
+points [22]:
+    number = 0.450125
+    value = 84.01958791042578
+points [23]:
+    number = 0.465125
+    value = 85.45238448956171
+points [24]:
+    number = 0.480125
+    value = 86.30422882726434
+points [25]:
+    number = 0.495125
+    value = 65.95765560418214
+points [26]:
+    number = 0.510125
+    value = 66.26644197327697
+points [27]:
+    number = 0.525125
+    value = 69.30249264777198
+points [28]:
+    number = 0.540125
+    value = 73.49204800123213
+points [29]:
+    number = 0.555125
+    value = 79.23236755243718
+points [30]:
+    number = 0.570125
+    value = 84.64596490066405
+points [31]:
+    number = 0.585125
+    value = 89.60723332501215
+points [32]:
+    number = 0.600125
+    value = 94.2948074691659
+points [33]:
+    number = 0.615125
+    value = 99.14977560682807
+points [34]:
+    number = 0.630125
+    value = 104.6111767620043
+points [35]:
+    number = 0.645125
+    value = 110.15103907453597
+points [36]:
+    number = 0.660125
+    value = 115.89390475976857
+points [37]:
+    number = 0.720125
+    value = 90.04810035692734
+points [38]:
+    number = 0.735125
+    value = 90.26910248876932
+points [39]:
+    number = 0.750125
+    value = 90.47707081380705
+points [40]:
+    number = 0.825125
+    value = 77.76022731022148
+points [41]:
+    number = 0.840125
+    value = 77.98597193421165
+points [42]:
+    number = 0.855125
+    value = 78.329388302411
+points [43]:
+    number = 0.960125
+    value = 119.21096251375242
+points [44]:
+    number = 0.975125
+    value = 121.55886566226788
+points [45]:
+    number = 0.990125
+    value = 129.5349069053146
+points [46]:
+    number = 1.005125
+    value = 141.22487459631583
+points [47]:
+    number = 1.020125
+    value = 159.4805803887779
+points [48]:
+    number = 1.035125
+    value = 168.47545256810605
+points [49]:
+    number = 1.050125
+    value = 174.4356225674976
+points [50]:
+    number = 1.0651249999999999
+    value = 180.64317837079545
+points [51]:
+    number = 1.080125
+    value = 185.7419450675226
+points [52]:
+    number = 1.095125
+    value = 188.7636276655136
+points [53]:
+    number = 1.110125
+    value = 190.64009458744613
+points [54]:
+    number = 1.125125
+    value = 191.37877342825323
+points [55]:
+    number = 1.140125
+    value = 192.79829071656465
+points [56]:
+    number = 1.155125
+    value = 195.73805402354404
+points [57]:
+    number = 1.170125
+    value = 198.55235204619714
+points [58]:
+    number = 1.185125
+    value = 199.53308173418753
+points [59]:
+    number = 1.2001249999999999
+    value = 199.86604435426023
+points [60]:
+    number = 1.215125
+    value = 200.8311954893105
+points [61]:
+    number = 1.230125
+    value = 200.97280884551606
+points [62]:
+    number = 1.245125
+    value = 200.05090543102696
+points [63]:
+    number = 1.260125
+    value = 199.42331567403926
+points [64]:
+    number = 1.275125
+    value = 196.12991058876253
+points [65]:
+    number = 1.425125
+    value = 175.13490093449187
+points [66]:
+    number = 1.4401249999999999
+    value = 174.11848836421927
+points [67]:
+    number = 1.455125
+    value = 172.77769390612292
+points [68]:
+    number = 1.515125
+    value = 143.30945985713225
+points [69]:
+    number = 1.530125
+    value = 142.19657918657197
+points [70]:
+    number = 1.5451249999999999
+    value = 141.68549677228808
+points [71]:
+    number = 1.560125
+    value = 141.46123688851745
+points [72]:
+    number = 1.665125
+    value = 204.13902212914658
+points [73]:
+    number = 1.6801249999999999
+    value = 209.03988010430325
+points [74]:
+    number = 1.695125
+    value = 221.9126760269872
+points [75]:
+    number = 1.710125
+    value = 241.33166404710747
+points [76]:
+    number = 1.725125
+    value = 270.96804554766146
+points [77]:
+    number = 1.740125
+    value = 282.0561756363013
+points [78]:
+    number = 1.755125
+    value = 290.3020351639475
+points [79]:
+    number = 1.770125
+    value = 299.004413000765
+points [80]:
+    number = 1.7851249999999999
+    value = 305.0970472545568
+points [81]:
+    number = 1.800125
+    value = 308.04284269366013
+points [82]:
+    number = 1.8151249999999999
+    value = 309.2396085916361
+points [83]:
+    number = 1.830125
+    value = 308.73126286161903
+points [84]:
+    number = 1.845125
+    value = 309.9712015724392
+points [85]:
+    number = 1.860125
+    value = 313.3550928927658
+points [86]:
+    number = 1.875125
+    value = 316.0535308656008
+points [87]:
+    number = 1.890125
+    value = 315.61715555194723
+points [88]:
+    number = 1.905125
+    value = 314.9487259279674
+points [89]:
+    number = 1.9201249999999999
+    value = 315.07861287377983
+points [90]:
+    number = 1.935125
+    value = 313.442213585766
+points [91]:
+    number = 1.9501249999999999
+    value = 310.84077752097926
+points [92]:
+    number = 1.965125
+    value = 308.20906639399635
+points [93]:
+    number = 1.980125
+    value = 301.5605803819292

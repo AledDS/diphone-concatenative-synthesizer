@@ -1,0 +1,66 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 4.277833333333334 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Difono" 
+        xmin = 0 
+        xmax = 4.277833333333334 
+        intervals: size = 13 
+        intervals [1]:
+            xmin = 0 
+            xmax = 0.17615813571523445 
+            text = "" 
+        intervals [2]:
+            xmin = 0.17615813571523445 
+            xmax = 0.4801625301834342 
+            text = "_A" 
+        intervals [3]:
+            xmin = 0.4801625301834342 
+            xmax = 0.8058815242565054 
+            text = "Am" 
+        intervals [4]:
+            xmin = 0.8058815242565054 
+            xmax = 1.1822679174076098 
+            text = "mA" 
+        intervals [5]:
+            xmin = 1.1822679174076098 
+            xmax = 1.5948453099001667 
+            text = "Af" 
+        intervals [6]:
+            xmin = 1.5948453099001667 
+            xmax = 1.9205643039732379 
+            text = "fA" 
+        intervals [7]:
+            xmin = 1.9205643039732379 
+            xmax = 2.369332695807247 
+            text = "At" 
+        intervals [8]:
+            xmin = 2.369332695807247 
+            xmax = 2.709528089616899 
+            text = "tA" 
+        intervals [9]:
+            xmin = 2.709528089616899 
+            xmax = 2.9918178844802275 
+            text = "As" 
+        intervals [10]:
+            xmin = 2.9918178844802275 
+            xmax = 3.4116334768410748 
+            text = "sA" 
+        intervals [11]:
+            xmin = 3.4116334768410748 
+            xmax = 3.7156378713092746 
+            text = "Al" 
+        intervals [12]:
+            xmin = 3.7156378713092746 
+            xmax = 4.041356865382346 
+            text = "lA" 
+        intervals [13]:
+            xmin = 4.041356865382346 
+            xmax = 4.277833333333334 
+            text = "A_" 

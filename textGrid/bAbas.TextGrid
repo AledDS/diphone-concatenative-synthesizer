@@ -1,0 +1,46 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 1.4378333333333333 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "Difono" 
+        xmin = 0 
+        xmax = 1.4378333333333333 
+        intervals: size = 8 
+        intervals [1]:
+            xmin = 0 
+            xmax = 0.27329971792670016 
+            text = "" 
+        intervals [2]:
+            xmin = 0.27329971792670016 
+            xmax = 0.38034509960763846 
+            text = "_b" 
+        intervals [3]:
+            xmin = 0.38034509960763846 
+            xmax = 0.5482117208800189 
+            text = "bA" 
+        intervals [4]:
+            xmin = 0.5482117208800189 
+            xmax = 0.7550039354909224 
+            text = "Ab" 
+        intervals [5]:
+            xmin = 0.7550039354909224 
+            xmax = 0.8985420609267261 
+            text = "ba" 
+        intervals [6]:
+            xmin = 0.8985420609267261 
+            xmax = 1.1272299217905488 
+            text = "as" 
+        intervals [7]:
+            xmin = 1.1272299217905488 
+            xmax = 1.3194250388995061 
+            text = "s_" 
+        intervals [8]:
+            xmin = 1.3194250388995061 
+            xmax = 1.4378333333333333 
+            text = "" 
